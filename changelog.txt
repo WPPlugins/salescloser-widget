@@ -1,0 +1,26 @@
+*** SalesCloser Widget Changelog ***
+
+2026-12-10 - version 2.1.2
+* Tweak - The "Powered by SalesCloser" credit link shows only when the admin turns it on (off by default).
+
+2026-12-03 - version 2.1.1
+* Tweak - Setup notice shows on the Plugins screen only.
+* Tweak - Clearer sign-in copy.
+
+2026-12-03 - version 2.1.0
+* Add - Connect with SalesCloser fills in the sign-up form with your email, your name and the site title. Without an account, you can create one or log in on the same screen.
+* Add - While the site connects, SalesCloser checks that the site is your own with a one-time signed code.
+* Add - Pick the agent from cards and the embed style from visual tiles with a live preview. The page shows if the agent is live on this site.
+* Add - The page shows the credits left on your account and each agent's conversations, leads and meetings of the last 30 and 7 days.
+* Add - WooCommerce: declares compatibility with HPOS and the Cart and Checkout blocks.
+* Tweak - The plugin page lives under Settings > SalesCloser Widget, with a "Settings" link on the Plugins screen. No redirect after activation.
+* Tweak - Until the site is connected, the Plugins and Dashboard screens show a dismissible "Finish setting up SalesCloser" notice.
+* Tweak - Connect with SalesCloser is the only way to connect. The manual dashboard address and agent form are gone.
+
+2026-11-13 - version 2.0.0
+* Add - Connect with SalesCloser through OAuth. The settings page shows your agents, the embed style picker and links to edit each agent in the dashboard.
+* Add - Five embed styles: floating button, bottom bar, full screen, sidebar and inline (with the [salescloser_widget] shortcode).
+* Add - Disconnect and uninstall revoke the connection.
+
+2026-11-10 - version 1.0.0
+* Add - First release.
