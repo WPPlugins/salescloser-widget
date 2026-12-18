@@ -4,19 +4,21 @@ Tags: chat, ai, agent, widget
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.1.2
+Stable tag: 2.2.0
 WC requires at least: 8.2
 WC tested up to: 11.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Puts your SalesCloser AI agent on this site. Connect your account, choose the agent and the embed style, and open the agent in your dashboard.
+Puts your SalesCloser AI agent on this site. Connect your account, choose the agent and the embed style, and change your assistant's settings in wp-admin.
 
 == Description ==
 
 Connect the site to your SalesCloser account with one button. The plugin then shows your agents, lets you choose the agent for this site and the embed style, and links each agent to its page in your dashboard. The agent answers visitors' chats and calls, books meetings and captures leads.
 
 The plugin requires a SalesCloser account (free trial or paid plan, see https://salescloser.ai). You can create one from the plugin when you connect. Without an account the plugin shows no widget.
+
+Once the site is connected, the SalesCloser Assistant page under Settings shows your assistant inside wp-admin: its settings and appearance, its face and voice, its knowledge, its inbox and its analytics. Your plan and your team stay on your SalesCloser dashboard.
 
 Embed styles:
 
@@ -31,6 +33,7 @@ Embed styles:
 1. Install and activate the plugin, then go to Settings → SalesCloser Widget (or click "Settings" under the plugin on the Plugins screen).
 2. Click "Connect with SalesCloser". Sign in, or create an account, and approve the connection.
 3. Back on the Settings → SalesCloser Widget page, pick the agent and the embed style, then click "Save changes".
+4. To change your assistant's settings, go to Settings → SalesCloser Assistant. It opens inside wp-admin.
 
 == FAQ ==
 
@@ -45,6 +48,10 @@ Only if you turn it on. The "Credit link" switch on the Settings → SalesCloser
 = Does the plugin call SalesCloser on every page view? =
 
 No. The settings are kept on this site. Only the widget script loads in the visitor's browser.
+
+= What is the SalesCloser Assistant page? =
+
+It is the Settings → SalesCloser Assistant page. It shows your assistant inside wp-admin — its settings and appearance, its face and voice, its knowledge, its inbox and its analytics — so you do not have to open your dashboard to change it. The page is part of this plugin and loads only the files the plugin ships. While you are on it, your browser calls SalesCloser at your dashboard address with a token SalesCloser gives the plugin for your WordPress user; the token is good for one hour and lives only in that page.
 
 == Screenshots ==
 
@@ -77,11 +84,17 @@ On a WooCommerce store, the WooCommerce data is shared only after an administrat
 To revoke it, click "Disconnect store" in the WooCommerce section of the settings page (SalesCloser drops the keys and the plugin deletes them from WooCommerce), click "Disconnect this site", or uninstall the plugin. You can also revoke the key under WooCommerce → Settings → Advanced → REST API.
 The widget can add a product to the visitor's cart through the WooCommerce Store API on this site. The plugin prints a WooCommerce Store API nonce on the page for that.
 
+From the SalesCloser Assistant page (administrators only, under Settings → SalesCloser Assistant), the plugin asks SalesCloser for a short-lived token for the WordPress user who opened the page: it sends your user id, your email address and your display name, and SalesCloser answers with a token that is good for one hour. While you use that page, your browser calls the SalesCloser API at your dashboard address directly with that token, to read and save your assistant's settings (its appearance, its face and voice, its knowledge, its inbox and its analytics) and the answers you type there. The page loads only the files this plugin ships: no script and no stylesheet comes from another server.
+
 The data goes to SalesCloser to run the AI agent and store the leads it captures. It is not sent anywhere else.
 * Terms of use: https://salescloser.ai/terms-of-use/
 * Privacy policy: https://salescloser.ai/privacy-policy/
 
 == Changelog ==
+
+= 2.2.0 =
+* New Settings → SalesCloser Assistant page: change your assistant's settings inside wp-admin — its appearance, its face and voice, its knowledge, its inbox and its analytics — without opening your dashboard. The page is part of the plugin and loads only the files the plugin ships.
+* The assistant page calls the SalesCloser API at your dashboard address from your browser, with a short-lived token the plugin asks SalesCloser for on your behalf: your user id, email address and display name go with that request.
 
 = 2.1.2 =
 * The "Powered by SalesCloser" credit link shows in the widget only when you turn it on (new "Credit link" switch, off by default).

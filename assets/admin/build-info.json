@@ -1,0 +1,26 @@
+{
+    "source_repo": "wishpond-dev/salescloser-dashboard",
+    "source_ref": "master",
+    "source_sha": "a7b3fd085178f86ea5fda481770dc045a9a1e18a",
+    "entry": "resources/js/shopify/app.js",
+    "built_at": "2026-12-18T03:46:39.916Z",
+    "node": "v20.20.2",
+    "files": {
+        "app-cca35ccb.js": {
+            "bytes": 1006211,
+            "sha256": "2383d1923504f9a303153f2089558321e86445bf71f8a9b8e7c6df4850fbc727"
+        },
+        "app-b6631316.css": {
+            "bytes": 130472,
+            "sha256": "b6631316695405e6d23dac16f89c9d9225a7837b531c62e736bb5e28735281e2"
+        },
+        "echo-bb4058f6.js": {
+            "bytes": 16106,
+            "sha256": "c059234e2e0090b0dc54fca6335c810d03d5a4ac48be779d21d535c84029836e"
+        },
+        "pusher-198c3afd.js": {
+            "bytes": 63037,
+            "sha256": "5665417ce6ddc4b7c044e961a74fe5acee4eee4c4d6f5cf27bbafe3eff0c2fd8"
+        }
+    }
+}

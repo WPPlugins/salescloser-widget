@@ -1,5 +1,9 @@
 *** SalesCloser Widget Changelog ***
 
+2026-12-16 - version 2.2.0
+* Add - Settings → SalesCloser Assistant: change your assistant's settings inside wp-admin (its appearance, its face and voice, its knowledge, its inbox and its analytics) without opening your dashboard. The page is bundled with the plugin and loads only the plugin's own files.
+* Add - The assistant page calls the SalesCloser API at your dashboard address from your browser, with a short-lived token the plugin asks SalesCloser for on your behalf (your user id, email address and display name go with that request).
+
 2026-12-10 - version 2.1.2
 * Tweak - The "Powered by SalesCloser" credit link shows only when the admin turns it on (off by default).
 

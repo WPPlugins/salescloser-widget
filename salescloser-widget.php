@@ -6,8 +6,8 @@
 
 /**
  * Plugin Name: SalesCloser Widget
- * Description: Puts your SalesCloser AI agent on this site. Connect with your SalesCloser account, see your agents, choose the agent and the embed style (floating button, bottom bar, full screen, sidebar or inline), and open the agent in your dashboard.
- * Version: 2.1.2
+ * Description: Puts your SalesCloser AI agent on this site. Connect with your SalesCloser account, see your agents, choose the agent and the embed style (floating button, bottom bar, full screen, sidebar or inline), and change your assistant's settings inside wp-admin.
+ * Version: 2.2.0
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Author: SalesCloser
@@ -22,7 +22,7 @@ if (! defined('ABSPATH')) {
     exit;
 }
 
-define('SALESCLOSER_WIDGET_VERSION', '2.1.2');
+define('SALESCLOSER_WIDGET_VERSION', '2.2.0');
 define('SALESCLOSER_WIDGET_FILE', __FILE__);
 
 // The plugin never touches order storage, and its add-to-cart uses the Store API the blocks use.
@@ -42,6 +42,7 @@ require_once __DIR__.'/includes/class-salescloser-widget-overview.php';
 require_once __DIR__.'/includes/class-salescloser-widget-overview-view.php';
 require_once __DIR__.'/includes/class-salescloser-widget-admin-view.php';
 require_once __DIR__.'/includes/class-salescloser-widget-admin.php';
+require_once __DIR__.'/includes/class-salescloser-widget-assistant.php';
 require_once __DIR__.'/includes/class-salescloser-widget-brand.php';
 require_once __DIR__.'/includes/class-salescloser-widget-preview.php';
 require_once __DIR__.'/includes/class-salescloser-widget-embed-options.php';
